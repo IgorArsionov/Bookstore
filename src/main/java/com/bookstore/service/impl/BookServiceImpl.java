@@ -1,6 +1,6 @@
 package com.bookstore.service.impl;
 
-import com.bookstore.model.entities.Book;
+import com.bookstore.model.Book;
 import com.bookstore.repository.BookRepository;
 import com.bookstore.service.BookService;
 import java.util.List;

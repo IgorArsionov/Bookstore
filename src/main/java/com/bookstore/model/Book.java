@@ -1,4 +1,4 @@
-package com.bookstore.model.entities;
+package com.bookstore.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

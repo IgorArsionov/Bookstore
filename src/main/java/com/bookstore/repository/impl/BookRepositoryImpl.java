@@ -1,7 +1,7 @@
 package com.bookstore.repository.impl;
 
 import com.bookstore.exception.DataProcessingException;
-import com.bookstore.model.entities.Book;
+import com.bookstore.model.Book;
 import com.bookstore.repository.BookRepository;
 import java.util.List;
 import org.hibernate.Session;

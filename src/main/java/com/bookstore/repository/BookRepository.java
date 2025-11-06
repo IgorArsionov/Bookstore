@@ -1,6 +1,6 @@
 package com.bookstore.repository;
 
-import com.bookstore.model.entities.Book;
+import com.bookstore.model.Book;
 import java.util.List;
 
 public interface BookRepository {
